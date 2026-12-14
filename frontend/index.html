@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bicky_nani_021 | Premium Cap Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#home">bicky_nani_021<span>CAP STORE</span></a>
+    <nav>
+      <a href="#home">Home</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a href="#account" id="loginLink">Login</a><button class="nav-logout" id="logoutBtn" hidden>Logout</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE SIGNATURE COLLECTION</p>
+        <h1>Wear your<br><em>own statement.</em></h1>
+        <p>Meet the bicky_nani_021 cap collection — clean design, everyday comfort and a premium finish made to stand out.</p>
+        <a class="gold-btn" href="#collection">Explore collection <span>↗</span></a>
+      </div>
+      <div class="hero-art"><div class="hero-orbit"></div><img src="assets/cap-01.svg" alt="Black premium cap"></div>
+      <div class="hero-note">BRAND · UNIQUE · PREMIUM</div>
+    </section>
+
+    <section class="intro" id="about">
+      <p class="eyebrow">MORE THAN A CAP</p>
+      <h2>Our brand. Your <em>identity.</em></h2>
+      <p class="intro-text">bicky_nani_021 brings together timeless streetwear style and comfortable everyday wear. Choose your favourite look and book your cap in a few simple steps.</p>
+      <div class="values"><span>01 / BRAND</span><span>02 / UNIQUE</span><span>03 / PREMIUM</span></div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-head"><div><p class="eyebrow">PICK YOUR STYLE</p><h2>Featured <em>caps</em></h2></div><p>10 styles · Made for every day</p></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div><p class="eyebrow">RESERVE YOUR FAVOURITE</p><h2>Make it <em>yours.</em></h2><p>Choose a cap, enter your details and send your booking. Our shop team can contact you to confirm.</p></div>
+      <form id="bookingForm" class="booking-form">
+        <label>Your name<input name="customerName" required placeholder="Enter your name"></label>
+        <label>Email<input name="email" type="email" required placeholder="you@example.com"></label>
+        <label>Select cap<select name="productId" id="capSelect" required></select></label>
+        <label>Quantity<input name="quantity" type="number" min="1" max="10" value="1" required></label>
+        <button class="gold-btn" type="submit">Book this cap <span>↗</span></button>
+        <p class="form-message" id="bookingMessage" role="status"></p>
+      </form>
+    </section>
+
+    <section class="account-section" id="account">
+      <div><p class="eyebrow">YOUR ACCOUNT</p><h2>Welcome to<br><em>the club.</em></h2><p>Create an account or log in before booking to keep your bookings connected to you.</p></div>
+      <div class="account-card">
+        <div class="tabs"><button class="tab active" data-mode="login">Login</button><button class="tab" data-mode="register">Create account</button></div>
+        <form id="accountForm">
+          <label id="nameWrap" hidden>Full name<input name="name" placeholder="Your name"></label>
+          <label>Email<input name="email" type="email" required placeholder="Email address"></label>
+          <label>Password<input name="password" type="password" minlength="6" required placeholder="At least 6 characters"></label>
+          <button class="gold-btn" type="submit" id="accountSubmit">Login <span>↗</span></button>
+          <p class="form-message" id="accountMessage" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div><a class="brand footer-brand" href="#home">bicky_nani_021<span>CAP STORE</span></a><p>Brand. Unique. Premium.</p></div>
+    <div><p class="eyebrow">CONTACT</p><p>Email: hello@bickynani021.example</p><p>Address: Your shop address</p></div>
+    <div><p class="eyebrow">FOLLOW & EXPLORE</p><p>Instagram: @bicky_nani_021</p><a href="#about">About our brand</a></div>
+    <small>© 2026 bicky_nani_021. All rights reserved.</small>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

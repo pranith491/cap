@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#20385d"/><stop offset="1" stop-color="#080808"/></linearGradient><linearGradient id="br" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8b66c"/><stop offset="1" stop-color="#20385d"/></linearGradient></defs>
+<ellipse cx="300" cy="420" rx="205" ry="24" fill="#000" opacity=".5"/>
+<path d="M116 304 C126 176 208 94 312 94 C423 94 493 184 493 302 C430 339 191 355 116 304Z" fill="url(#g)" stroke="#d8b66c" stroke-width="5"/>
+<path d="M116 300 C207 337 400 337 493 300 C486 355 401 385 288 384 C190 383 127 351 116 300Z" fill="#20385d" stroke="#d8b66c" stroke-width="5"/>
+<path d="M290 382 C390 363 499 325 548 341 C525 397 404 428 280 409Z" fill="url(#br)" stroke="#d8b66c" stroke-width="5"/>
+<path d="M300 102 L300 320 M173 250 Q300 290 426 250" stroke="#d8b66c" stroke-width="3" opacity=".55" fill="none"/>
+<circle cx="300" cy="224" r="38" fill="none" stroke="#d8b66c" stroke-width="5"/>
+<text x="300" y="232" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#d8b66c">BN</text>
+<path d="M190 304 Q300 329 410 304" stroke="#d8b66c" stroke-width="4" fill="none" opacity=".7"/>
+<text x="300" y="475" text-anchor="middle" font-family="Arial" font-size="15" letter-spacing="7" fill="#d8b66c">BICKY NANI / 06</text>
+</svg>
